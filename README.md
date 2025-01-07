@@ -33,7 +33,7 @@ Aparecerá la dirección de la wallet una vez esté conectada.
 ### **Consulta de Contratos**
 Al ingresar el hash de una transacción, será posible verificar los datos del empleado asociado.
 
-![Ingreso del Hash](img/buscarRegstro1.png)  
+![Ingreso del Hash](img/buscarRegistro1.png)  
 ![Búsqueda Devuelta](img/walletConectada.png)
 
 ---

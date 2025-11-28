@@ -7,7 +7,7 @@ module.exports = {
     'truffle-plugin-verify'
   ],
   api_keys: {
-    bscscan: 'Mi-api-key'
+    bscscan: process.env.BSCSCAN_API_KEY || '' // Replace with your BscScan API key
   },
   networks: {
     development: {
@@ -17,11 +17,11 @@ module.exports = {
     },
     bsc_testnet: {
       provider: () => new HDWalletProvider(
-        'Mi-mnemonic', // Replace with your mnemonic
-        `https://data-seed-prebsc-1-s1.binance.org:8545`,
+        process.env.MNEMONIC || '', // Replace with your mnemonic
+        process.env.BSC_TESTNET_RPC_URL || '', // Replace with your BSC Testnet RPC URL
         0
       ),
-      from: "bsc-acount", // Replace with your BSC Testnet account address
+      from: process.env.BSC_ACCOUNT || '', // Replace with your BSC Testnet account address
       gas: "4500000",
       gasPrice: "10000000000",
       network_id: 97, // **Crucial addition: Network ID for BSC Testnet**
